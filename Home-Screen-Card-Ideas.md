@@ -1,2 +1,2 @@
-Local Weather.
-Tick history graph with y axis bing difficulty.
+* Local Weather.
+* Tick history graph with y axis bing difficulty.
